@@ -1,10 +1,10 @@
-# Core
+## Core
 
 ### [Libraries.io](https://github.com/librariesio/libraries.io)
 
 Main rails app
 
-# Manifest Parsers
+## Manifest Parsers
 
 ### [Librarian](https://github.com/librariesio/librarian)
 
@@ -38,13 +38,13 @@ Elixir parser for Hex dependency manifests
 
 Convert clojars.org data to JSON
 
-# API
+## API
 
 ### [Firehose](https://github.com/librariesio/firehose)
 
 Server Sent Events API for Libraries.io releases
 
-# Libraries
+## Libraries
 
 ### [Languages](https://github.com/librariesio/languages)
 
@@ -90,7 +90,7 @@ Generate Libraries.io favicons for a given colour or language
 
 Metadata about every package manager that Libraries.io supports
 
-# GitHub Firehose
+## GitHub Firehose
 
 ### [Github Firehose](https://github.com/librariesio/github-firehose)
 
@@ -100,7 +100,7 @@ Server Sent Events firehose of GitHub public timeline
 
 Send events from the GitHub firehose into Sidekiq
 
-# Webhooks
+## Webhooks
 
 ### [Lib2Issues](https://github.com/librariesio/lib2issues)
 
@@ -114,7 +114,7 @@ Rerun travis-ci tests after any dependency is updated
 
 Automated dependency updates for Node.js projects
 
-# Bots
+## Bots
 
 ### [Just Open Sourced](https://github.com/librariesio/justopensourced)
 
@@ -128,7 +128,7 @@ Tweets whenever someone opens their first open source pull request on GitHub
 
 Libraries.io hubot
 
-# Other
+## Other
 
 ### [Support](https://github.com/librariesio/support)
 
