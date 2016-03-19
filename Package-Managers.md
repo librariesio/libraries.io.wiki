@@ -23,7 +23,7 @@
 | [Maven](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/maven.rb) | [maven.org](http://maven.org) | - | Java | true | false | - |
 | [Meteor](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/meteor.rb) | [atmospherejs.com](https://atmospherejs.com) | - | JavaScript | true | false | - |
 | [NPM](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/npm.rb) | [npmjs.com](https://www.npmjs.com) | - | JavaScript | true | true | - |
-| [Nimble](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/nimble.rb) | [github.com/nim-lang/nimble](https://github.com/nim-lang/nimble) | - | Nimrod | false | false | - |
+| [Nimble](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/nimble.rb) | - | [nim-lang/nimble](https://github.com/nim-lang/nimble) | Nimrod | false | false | - |
 | [NuGet](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/nuget.rb) | [nuget.org](https://www.nuget.org) | - | C# | true | true | - |
 | [Packagist](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/packagist.rb) | [packagist.org](https://packagist.org) | - | PHP | true | true | - |
 | [PlatformIO](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/platformio.rb) | [platformio.org](http://platformio.org) | - | C++ | true | false | - |
