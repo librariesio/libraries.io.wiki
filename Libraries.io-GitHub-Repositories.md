@@ -1,3 +1,5 @@
+An overview of the different pieces that make up the Libraries.io platform
+
 ## Core
 
 ### [Libraries.io](https://github.com/librariesio/libraries.io)
