@@ -10,3 +10,17 @@ Libraries.io will then augment package manager data with data from GitHub if one
 - Owner ([GitHub user](https://github.com/librariesio/libraries.io/blob/master/app/models/github_user.rb) or [GitHub Org](https://github.com/librariesio/libraries.io/blob/master/app/models/github_organisation.rb))
 - Source repository if it's a fork
 - [Dependency Manifests](https://github.com/librariesio/libraries.io/blob/master/app/models/manifest.rb)
+
+# TODO
+
+- SPDX license normalization
+- Repository Dependencies
+- Falling back to GitHub tags when no versions available
+- Notifications
+- Webhooks
+- Repository monitoring
+- GitHub Firehose
+- Deprecated and unmaintained detection
+- Removal detection
+- Recommendations
+- SourceRank
