@@ -3,11 +3,11 @@
 | [Alcatraz](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/alcatraz.rb)  | [alcatraz.io](http://alcatraz.io) | [alcatraz/alcatraz-packages](https://github.com/alcatraz/alcatraz-packages) | Objective-C  | Git tags only | False | - |
 | [Atom](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/atom.rb) | [atom.io](https://atom.io) | [atom/apm](https://github.com/atom/apm) | JavaScript | True | NPM Dependencies per version | - |
 | [Biicode](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/biicode.rb)  | [github.com/biicode](https://github.com/biicode/) | [biicode/biicode](https://github.com/biicode/biicode) | C++ | True | True | Defunct |
-| [Bower](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/bower.rb) | [http://bower.io](http://bower.io) | - | JavaScript | false | false | - |
+| [Bower](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/bower.rb) | [bower.io](http://bower.io) | [bower/bower](https://github.com/bower/bower) | JavaScript | false | false | - |
 | [CPAN](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/cpan.rb) | [metacpan.org](https://metacpan.org) | - | Perl | true | false | - |
 | [CRAN](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/cran.rb) | [cran.r-project.org](http://cran.r-project.org/) | - | R | true | true | - |
 | [Cargo](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/cargo.rb) | [crates.io](https://crates.io) | - | Rust | true | true | - |
-| [Carthage](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/carthage.rb) | [github.com/Carthage/Carthage](https://github.com/Carthage/Carthage) | - | Swift | false | false | - |
+| [Carthage](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/carthage.rb) | - | [Carthage/Carthage](https://github.com/Carthage/Carthage) | Swift | false | false | - |
 | [Clojars](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/clojars.rb) | [clojars.org](https://clojars.org) | - | Clojure | true | false | - |
 | [CocoaPods](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/cocoapods.rb) | [cocoapods.org](http://cocoapods.org/) | - | Objective-C | true | false | - |
 | [Dub](https://github.com/librariesio/libraries.io/blob/master/app/models/repositories/dub.rb) | [code.dlang.org](http://code.dlang.org) | - | D | true | true | - |
