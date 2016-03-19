@@ -24,3 +24,10 @@ Libraries.io will then augment package manager data with data from GitHub if one
 - Removal detection
 - Recommendations
 - SourceRank
+- Distributed package managers (Carthage)
+- Firehose
+- Rest API
+- Dependency warnings
+- Project suggestions
+- Project mutes
+- Subscriptions
