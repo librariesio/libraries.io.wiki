@@ -11,6 +11,16 @@ Libraries.io will then augment package manager data with data from GitHub if one
 - Source repository if it's a fork
 - [Dependency Manifests](https://github.com/librariesio/libraries.io/blob/master/app/models/manifest.rb)
 
+## SPDX licenses
+
+All license names are ran through the [SPDX](https://github.com/librariesio/spdx) gem to normalize as many different ways of writing the name of standard licenses into a single version, which is then used for filtering within search and listing on https://libraries.io/licenses
+
+Licenses are stored as arrays on projects as library can have multiple licenses.
+
+If a project has a non-standard or commercial license it's currently normalized to "Other" and not indexed in search.
+
+GitHub repositories have one license stored against them if provided by the [GitHub license api](https://developer.github.com/v3/licenses/), if a library doesn't have any license data from the package manager then it will fallback to using the GitHub license if it's source is on GitHub.
+
 # TODO
 
 - SPDX license normalization
