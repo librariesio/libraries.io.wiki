@@ -11,6 +11,8 @@ Libraries.io will then augment package manager data with data from GitHub if one
 - Source repository if it's a fork
 - [Dependency Manifests](https://github.com/librariesio/libraries.io/blob/master/app/models/manifest.rb)
 
+Some package managers that don't have a concept of published versions (like Go and Bower), often they will fall back to using tags from a source repository if available, Libraries.io attempts to use GitHub tags as a fallback for all package managers that don't make version information.
+
 ## SPDX licenses
 
 All license names are ran through the [SPDX](https://github.com/librariesio/spdx) gem to normalize as many different ways of writing the name of standard licenses into a single version, which is then used for filtering within search and listing on https://libraries.io/licenses
@@ -23,18 +25,16 @@ GitHub repositories have one license stored against them if provided by the [Git
 
 # TODO
 
-- SPDX license normalization
+- GitHub Firehose
+- Repository monitoring
 - Repository Dependencies
-- Falling back to GitHub tags when no versions available
+- Distributed package managers (Carthage)
 - Notifications
 - Webhooks
-- Repository monitoring
-- GitHub Firehose
+- SourceRank
 - Deprecated and unmaintained detection
 - Removal detection
 - Recommendations
-- SourceRank
-- Distributed package managers (Carthage)
 - Firehose
 - Rest API
 - Dependency warnings
