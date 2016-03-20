@@ -1,0 +1,22 @@
+- Download issues
+  - Help wanted
+  - Average time to response
+    - Dead/alive
+- Cache source code
+  - Browse Source
+    - Parse license and language from source
+      - Version level info (license, language, readme, source etc)
+    - Documentation generation
+    - Diffs between versions
+    - Changelogs
+- Project level activity feeds
+  - Unified events and notification system
+- Security Advisories
+- Repository audits
+  - Repo suggestions
+- Open source calls to action
+- Autocomplete on search
+- Source rank on GitHub repos
+- Bitbucket/GitLab/SourceForge info
+- Repo activity feeds
+  - Watch Repos (notifications of github tags)
