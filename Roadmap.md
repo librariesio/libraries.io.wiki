@@ -20,5 +20,5 @@
 - Autocomplete on search [#124](https://github.com/librariesio/libraries.io/issues/124)
 - Source rank on repos
 - Bitbucket/GitLab/SourceForge info [#4](https://github.com/librariesio/libraries.io/issues/4)
-- Repo activity feeds 
+- Repo activity feeds [#476](https://github.com/librariesio/libraries.io/issues/476)
   - Watch Repos (notifications of github tags, status change etc) [#127](https://github.com/librariesio/libraries.io/issues/127)
