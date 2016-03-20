@@ -7,8 +7,8 @@ High level feature plan
 - Package manager tarball/source urls [#46](https://github.com/librariesio/libraries.io/issues/46)
   - Cache source code [#35](https://github.com/librariesio/libraries.io/issues/35)
     - Browse Source [#474](https://github.com/librariesio/libraries.io/issues/474)
-    - Parse license and language from source
-      - Version level info (license, language, readme, source etc)
+    - Parse license and language from source [#5](https://github.com/librariesio/libraries.io/issues/5), [#29](https://github.com/librariesio/libraries.io/issues/29)
+      - Version level info (license, language, readme, source etc) [#475](https://github.com/librariesio/libraries.io/issues/475)
     - Documentation generation
     - Diffs between versions
     - Changelogs
