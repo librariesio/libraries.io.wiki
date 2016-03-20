@@ -17,7 +17,6 @@
   - Unified events and notification system [#410](https://github.com/librariesio/libraries.io/issues/410)
 - Security Advisories [#21](https://github.com/librariesio/libraries.io/issues/21)
 - Repo suggestions [#24](https://github.com/librariesio/libraries.io/issues/24)
-- Open source calls to action 
 - Autocomplete on search [#124](https://github.com/librariesio/libraries.io/issues/124)
 - Source rank on repos
 - Bitbucket/GitLab/SourceForge info [#4](https://github.com/librariesio/libraries.io/issues/4)
