@@ -1,4 +1,4 @@
-High level feature plan
+## High level feature plan
 
 - Download issues [#159](https://github.com/librariesio/libraries.io/issues/159)
   - Help wanted [#471](https://github.com/librariesio/libraries.io/issues/471)
