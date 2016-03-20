@@ -2,7 +2,7 @@ High level feature plan
 
 - Download issues [#159](https://github.com/librariesio/libraries.io/issues/159)
   - Help wanted [#471](https://github.com/librariesio/libraries.io/issues/471)
-  - Average time to response
+  - Average time to response [#472](https://github.com/librariesio/libraries.io/issues/472)
     - Dead/alive
 - Cache source code
   - Browse Source
