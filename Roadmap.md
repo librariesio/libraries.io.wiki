@@ -4,8 +4,9 @@ High level feature plan
   - Help wanted [#471](https://github.com/librariesio/libraries.io/issues/471)
   - Average time to response [#472](https://github.com/librariesio/libraries.io/issues/472)
     - Dead/alive [#473](https://github.com/librariesio/libraries.io/issues/473)
-- Cache source code
-  - Browse Source
+- Package manager tarball/source urls [#46](https://github.com/librariesio/libraries.io/issues/46)
+  - Cache source code [#35](https://github.com/librariesio/libraries.io/issues/35)
+    - Browse Source
     - Parse license and language from source
       - Version level info (license, language, readme, source etc)
     - Documentation generation
