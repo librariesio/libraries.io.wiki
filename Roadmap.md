@@ -18,7 +18,7 @@
 - Security Advisories [#21](https://github.com/librariesio/libraries.io/issues/21)
 - Repo suggestions [#24](https://github.com/librariesio/libraries.io/issues/24)
 - Autocomplete on search [#124](https://github.com/librariesio/libraries.io/issues/124)
-- Source rank on repos
+- Source rank for repos [#477](https://github.com/librariesio/libraries.io/issues/477)
 - Bitbucket/GitLab/SourceForge info [#4](https://github.com/librariesio/libraries.io/issues/4)
 - Repo activity feeds [#476](https://github.com/librariesio/libraries.io/issues/476)
   - Watch Repos (notifications of github tags, status change etc) [#127](https://github.com/librariesio/libraries.io/issues/127)
