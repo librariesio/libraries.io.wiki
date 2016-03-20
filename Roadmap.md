@@ -10,17 +10,17 @@ High level feature plan
       - Per version readmes
     - Parse license and language from source [#5](https://github.com/librariesio/libraries.io/issues/5), [#29](https://github.com/librariesio/libraries.io/issues/29)
       - Version level info [#475](https://github.com/librariesio/libraries.io/issues/475)
-    - Documentation generation
-    - Diffs between versions
-    - Changelogs
-- Project level activity feeds
-  - Unified events and notification system
-- Security Advisories
-- Repository audits
-  - Repo suggestions
-- Open source calls to action
-- Autocomplete on search
-- Source rank on GitHub repos
-- Bitbucket/GitLab/SourceForge info
-- Repo activity feeds
-  - Watch Repos (notifications of github tags)
+    - Documentation generation [#31](https://github.com/librariesio/libraries.io/issues/31)
+    - Diffs between versions [#18](https://github.com/librariesio/libraries.io/issues/18)
+    - Changelogs [#38](https://github.com/librariesio/libraries.io/issues/38)
+- Project level activity feeds [#39](https://github.com/librariesio/libraries.io/issues/39)
+  - Unified events and notification system [#410](https://github.com/librariesio/libraries.io/issues/410)
+- Security Advisories [#21](https://github.com/librariesio/libraries.io/issues/21)
+- Repository audits 
+  - Repo suggestions [#24](https://github.com/librariesio/libraries.io/issues/24)
+- Open source calls to action 
+- Autocomplete on search [#124](https://github.com/librariesio/libraries.io/issues/124)
+- Source rank on repos
+- Bitbucket/GitLab/SourceForge info [#4](https://github.com/librariesio/libraries.io/issues/4)
+- Repo activity feeds 
+  - Watch Repos (notifications of github tags, status change etc) [#127](https://github.com/librariesio/libraries.io/issues/127)
