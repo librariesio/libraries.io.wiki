@@ -1,5 +1,5 @@
 Website: https://libraries.io<br>
-GitHub: https://github.com/librariesio
-Twitter: https://twitter.com/librariesio
-Gitter: https://gitter.im/librariesio/support
+GitHub: https://github.com/librariesio<br>
+Twitter: https://twitter.com/librariesio<br>
+Gitter: https://gitter.im/librariesio/support<br>
 Support: https://github.com/librariesio/support/issues/new
