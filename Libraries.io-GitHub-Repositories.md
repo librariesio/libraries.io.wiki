@@ -12,9 +12,13 @@ Main rails app
 
 GitHub manifest parsing API service
 
-### [Librariean Parsers](https://github.com/librariesio/librarian-parsers)
+### [Librarian Parsers](https://github.com/librariesio/librarian-parsers)
 
 Manifest parsers for Librarian
+
+### [Librarian CLI](https://github.com/librariesio/librarian-cli)
+
+File based dependency manifest parsing
 
 ### [Bibliothecary](https://github.com/librariesio/bibliothecary)
 
