@@ -49,3 +49,4 @@ Plan for the future:
 
 - Use Cloudflare for dns and ssl
 - Move postgres, elasticsearch, redis, memcache, cron and main rails apps to https://www.scaleway.com/
+- automate server configuration with chef
