@@ -6,6 +6,10 @@ High level overview of how and why Libraries.io works the way it does with links
 
 High level map for future additions and improvements
 
+## [Infrastructure](https://github.com/librariesio/libraries.io/wiki/Infrastructure)
+
+See how Libraries.io ticks and where all the services are running
+
 ## [Libraries.io GitHub Repositories](https://github.com/librariesio/libraries.io/wiki/Libraries.io-GitHub-Repositories)
 
 A grouped list of all the repositories on the @librariesio github organization
