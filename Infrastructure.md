@@ -6,7 +6,6 @@ Where all the services and apis currently exist:
 - Sendgrid email bronze addon
 - Redis Cloud 250mb addon
 - Heroku scheduler addon
-- SSL endpoint addon
 
 ### Other Free Heroku apps
 - firehose node app
@@ -24,7 +23,6 @@ Where all the services and apis currently exist:
 - travis-rebuilder sinatra app
 
 ### Scaleway
-
 - Postgres
 
 ### Redis Cloud
@@ -39,8 +37,11 @@ Where all the services and apis currently exist:
 ### Bugsnag
 - error reporting
 
-### DNSimple
+### Cloudflare
 - DNS
+- SSL
+
+### DNSimple
 - Registrar
 
 ### Google Apps
