@@ -51,6 +51,5 @@ Where all the services and apis currently exist:
 
 Plan for the future:
 
-- Use Cloudflare for dns and ssl
-- Move postgres, elasticsearch, redis, memcache, cron and main rails apps to https://www.scaleway.com/
+- Move elasticsearch, redis, memcache, cron and main rails apps to https://www.scaleway.com/
 - automate server configuration with chef
