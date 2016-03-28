@@ -4,7 +4,6 @@ Where all the services and apis currently exist:
 - Rails application
 - Sidekiq workers
 - Sendgrid email bronze addon
-- Postgres Standard 4 addon :moneybag: 
 - Redis Cloud 250mb addon
 - Heroku scheduler addon
 - SSL endpoint addon
@@ -23,6 +22,10 @@ Where all the services and apis currently exist:
 - justopensourced twitter bot
 - mix-deps-json elixir app
 - travis-rebuilder sinatra app
+
+### Scaleway
+
+- Postgres
 
 ### Redis Cloud
 - memcached
