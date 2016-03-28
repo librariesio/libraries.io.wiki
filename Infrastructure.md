@@ -7,21 +7,6 @@ Where all the services and apis currently exist:
 - Redis Cloud 250mb addon
 - Heroku scheduler addon
 
-### Other Free Heroku apps
-- firehose node app
-- librarian node app
-- gemparser sinatra app
-- github sinatra app
-- carthageparser sinatra app
-- clojars-json clojure app
-- firstprbot twitter bot
-- github-dispatch ruby app
-- github-firehose node app
-- libby the libraries hubot
-- justopensourced twitter bot
-- mix-deps-json elixir app
-- travis-rebuilder sinatra app
-
 ### Scaleway
 - Postgres
 
@@ -46,6 +31,21 @@ Where all the services and apis currently exist:
 
 ### Google Apps
 - @libraries.io email
+
+### Other Free Heroku apps
+- firehose node app
+- librarian node app
+- gemparser sinatra app
+- github sinatra app
+- carthageparser sinatra app
+- clojars-json clojure app
+- firstprbot twitter bot
+- github-dispatch ruby app
+- github-firehose node app
+- libby the libraries hubot
+- justopensourced twitter bot
+- mix-deps-json elixir app
+- travis-rebuilder sinatra app
 
 <hr>
 
