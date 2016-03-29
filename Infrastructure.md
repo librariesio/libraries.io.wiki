@@ -1,20 +1,21 @@
 Where all the services and apis currently exist:
 
 ### Heroku 
-- Rails application
-- Sidekiq workers
-- Sendgrid email bronze addon
-- Redis Cloud 250mb addon
-- Heroku scheduler addon
+- Rails application (eu)
+- Sidekiq workers (eu)
+- Sendgrid email bronze addon (us)
+
+- Heroku scheduler addon (eu)
 
 ### Scaleway
-- Postgres
+- Postgres (eu)
 
 ### Redis Cloud
-- memcached
+- redis 250mb (eu)
+- memcached (eu)
 
 ### Digital Ocean
-- Elasticsearch
+- Elasticsearch (us)
 
 ### Hirefire
 - heroku autoscaling
