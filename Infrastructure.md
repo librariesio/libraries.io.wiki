@@ -1,21 +1,18 @@
 Where all the services and apis currently exist:
 
 ### Heroku 
-- Rails application (eu)
-- Sidekiq workers (eu)
-- Sendgrid email bronze addon (us)
-
-- Heroku scheduler addon (eu)
+- Rails application
+- Sidekiq workers
+- Sendgrid email bronze addon
+- Heroku scheduler addon
 
 ### Scaleway
-- Postgres (eu)
+- Postgres
+- Elasticsearch
 
 ### Redis Cloud
-- redis 250mb (eu)
-- memcached (eu)
-
-### Digital Ocean
-- Elasticsearch (us)
+- redis 250mb
+- memcached
 
 ### Hirefire
 - heroku autoscaling
@@ -52,5 +49,5 @@ Where all the services and apis currently exist:
 
 Plan for the future:
 
-- Move elasticsearch, redis, memcache, cron and main rails apps to https://www.scaleway.com/
+- Move redis, memcache, cron and main rails apps to https://www.scaleway.com/
 - automate server configuration with chef
