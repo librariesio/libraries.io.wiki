@@ -9,9 +9,9 @@ Where all the services and apis currently exist:
 ### Scaleway
 - Postgres
 - Elasticsearch
+- Redis
 
 ### Redis Cloud
-- redis 250mb
 - memcached
 
 ### Hirefire
@@ -49,5 +49,5 @@ Where all the services and apis currently exist:
 
 Plan for the future:
 
-- Move redis, memcache, cron and main rails apps to https://www.scaleway.com/
+- Move memcache, cron and main rails apps to https://www.scaleway.com/
 - automate server configuration with chef
