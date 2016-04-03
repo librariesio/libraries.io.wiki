@@ -20,6 +20,9 @@ Where all the services and apis currently exist:
 ### Bugsnag
 - error reporting
 
+### Monitoring
+- datadog
+
 ### Cloudflare
 - DNS
 - SSL
