@@ -21,6 +21,5 @@
 - Source rank for repos [#477](https://github.com/librariesio/libraries.io/issues/477)
   - Repository Search [#499](https://github.com/librariesio/libraries.io/issues/499)
 - Bitbucket/GitLab/SourceForge info [#4](https://github.com/librariesio/libraries.io/issues/4)
-(https://github.com/librariesio/libraries.io/issues/127)
 - Repo suggestions [#24](https://github.com/librariesio/libraries.io/issues/24)
 - Autocomplete on search [#124](https://github.com/librariesio/libraries.io/issues/124)
