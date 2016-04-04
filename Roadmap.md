@@ -16,7 +16,7 @@
 - Project level activity feeds [#39](https://github.com/librariesio/libraries.io/issues/39)
   - Unified events and notification system [#410](https://github.com/librariesio/libraries.io/issues/410)
   - Repo activity feeds [#476](https://github.com/librariesio/libraries.io/issues/476)
-  - Watch Repos (notifications of github tags, status change etc) [#127]
+    - Watch Repos (notifications of github tags, status change etc) [#127]
 - Security Advisories [#21](https://github.com/librariesio/libraries.io/issues/21)
 - Source rank for repos [#477](https://github.com/librariesio/libraries.io/issues/477)
   - Repository Search [#499](https://github.com/librariesio/libraries.io/issues/499)
