@@ -4,7 +4,7 @@
   - Help wanted [#471](https://github.com/librariesio/libraries.io/issues/471)
   - Average time to response [#472](https://github.com/librariesio/libraries.io/issues/472)
     - Dead/alive [#473](https://github.com/librariesio/libraries.io/issues/473)
-- Repository Search [#499](https://github.com/librariesio/libraries.io/issues/499)
+- ~~Repository Search [#499](https://github.com/librariesio/libraries.io/issues/499)~~
 - Source rank for repos [#477](https://github.com/librariesio/libraries.io/issues/477)
 - Package manager tarball/source urls [#46](https://github.com/librariesio/libraries.io/issues/46)
   - Cache source code [#35](https://github.com/librariesio/libraries.io/issues/35)
