@@ -1,10 +1,7 @@
 ## High level feature plan
 
-- ~~Download issues [#159](https://github.com/librariesio/libraries.io/issues/159)~~
-  - ~~Help wanted [#471](https://github.com/librariesio/libraries.io/issues/471)~~
-  - Average time to response [#472](https://github.com/librariesio/libraries.io/issues/472)
-    - Dead/alive [#473](https://github.com/librariesio/libraries.io/issues/473)
-- ~~Repository Search [#499](https://github.com/librariesio/libraries.io/issues/499)~~
+- Average time to response [#472](https://github.com/librariesio/libraries.io/issues/472)
+  - Dead/alive [#473](https://github.com/librariesio/libraries.io/issues/473)
 - Source rank for repos [#477](https://github.com/librariesio/libraries.io/issues/477)
 - Package manager tarball/source urls [#46](https://github.com/librariesio/libraries.io/issues/46)
   - Cache source code [#35](https://github.com/librariesio/libraries.io/issues/35)
