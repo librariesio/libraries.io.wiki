@@ -13,6 +13,7 @@
     - Diffs between versions [#18](https://github.com/librariesio/libraries.io/issues/18)
     - Changelogs [#38](https://github.com/librariesio/libraries.io/issues/38)
 - Security Advisories [#21](https://github.com/librariesio/libraries.io/issues/21)
+- Open Data Exports [#609](https://github.com/librariesio/libraries.io/issues/609)
 - Project level activity feeds [#39](https://github.com/librariesio/libraries.io/issues/39)
   - Unified events and notification system [#410](https://github.com/librariesio/libraries.io/issues/410)
   - Repo activity feeds [#476](https://github.com/librariesio/libraries.io/issues/476)
