@@ -1,17 +1,15 @@
 Where all the services and apis currently exist:
 
 ### Heroku 
-- Rails application
 - Sidekiq workers
 - Sendgrid email bronze addon
 - Heroku scheduler addon
 
 ### Scaleway
 - Postgres
+- Rails application
 - Elasticsearch
 - Redis
-
-### Redis Cloud
 - memcached
 
 ### Hirefire
