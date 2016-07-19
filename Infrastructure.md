@@ -50,5 +50,5 @@ Where all the services and apis currently exist:
 
 Plan for the future:
 
-- Move memcache, cron and main rails apps to https://www.scaleway.com/
+- Move workers and cron to https://www.scaleway.com/
 - automate server configuration with chef
