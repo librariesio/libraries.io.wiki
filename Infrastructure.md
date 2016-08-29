@@ -1,19 +1,18 @@
 Where all the services and apis currently exist:
 
 ### Heroku 
-- Sidekiq workers
 - Sendgrid email bronze addon
 - Heroku scheduler addon
 
 ### Scaleway
-- Postgres
 - Rails application
 - Elasticsearch
 - Redis
 - memcached
+- Sidekiq workers
 
-### Hirefire
-- heroku autoscaling
+### Online.net
+- Postgres
 
 ### Bugsnag
 - error reporting
@@ -50,5 +49,5 @@ Where all the services and apis currently exist:
 
 Plan for the future:
 
-- Move workers and cron to https://www.scaleway.com/
+- Move cron to https://www.scaleway.com/
 - automate server configuration with chef
