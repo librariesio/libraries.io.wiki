@@ -1,4 +1,4 @@
-Where all the services and apis currently exist:
+Where all the services and APIs currently exist:
 
 ### Heroku 
 - Sendgrid email bronze addon
