@@ -1,3 +1,7 @@
+## Warning
+
+This documentation is now deprecated. Check out our [Documentation repo](https://github.com/librariesio/documentation) or it's generated website at https://docs.libraries.io.
+
 ## [How Libraries.io Works](https://github.com/librariesio/libraries.io/wiki/How-Libraries.io-Works)
 
 High level overview of how and why Libraries.io works the way it does with links to relevant code files.
