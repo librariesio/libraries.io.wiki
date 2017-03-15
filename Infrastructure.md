@@ -2,7 +2,6 @@ Where all the services and APIs currently exist:
 
 ### Heroku 
 - Sendgrid email bronze addon
-- Heroku scheduler addon
 
 ### Scaleway
 - Rails application
@@ -10,15 +9,13 @@ Where all the services and APIs currently exist:
 - Redis
 - memcached
 - Sidekiq workers
+- cron
 
 ### Online.net
 - Postgres
 
 ### Bugsnag
 - error reporting
-
-### Monitoring
-- datadog
 
 ### Cloudflare
 - DNS
@@ -32,8 +29,6 @@ Where all the services and APIs currently exist:
 
 ### Other Free Heroku apps
 - firehose node app
-- librarian node app
-- gemparser sinatra app
 - github sinatra app
 - carthageparser sinatra app
 - clojars-json clojure app
@@ -44,10 +39,3 @@ Where all the services and APIs currently exist:
 - justopensourced twitter bot
 - mix-deps-json elixir app
 - travis-rebuilder sinatra app
-
-<hr>
-
-Plan for the future:
-
-- Move cron to https://www.scaleway.com/
-- automate server configuration with chef
